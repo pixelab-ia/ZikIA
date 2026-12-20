@@ -1,7 +1,7 @@
 <div align="center">
   <img alt="ZikIA logo" src="./assets/design/zikia_logo.png" width="220" />
   <br>
-  <img alt="project's banner" src="./assets/design/ic_banner.png" width="1080" />    
+  <img alt="project's banner" src="./assets/design/ic_banner.jpg" width="1080" />    
   
   <h3>🌐 <a href="https://zikia.vercel.app/">Official Website</a></h3>
   <p>
