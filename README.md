@@ -3,7 +3,7 @@
   <br>
   <img alt="project's banner" src="./assets/design/ic_banner2.png" width="1080" />    
   
-  <h3>🌐 <a href="https://n-zik.vercel.app/">Official Website</a></h3>
+  <h3>🌐 <a href="https://zikia.vercel.app/">Official Website</a></h3>
   <p>
     <b>ZikIA</b> is a multilingual, open-source Android music app, forked from <b>N-Zik</b> and developed in close collaboration with YouTube.
   </p>
@@ -11,7 +11,7 @@
     Unlike the main <b>N-Zik</b> project, all necessary authorizations have been obtained directly from YouTube for <b>ZikIA</b>.
   </p>
   <p>
-    A desktop companion is available: <a href="https://github.com/N-Zik-Group/N-Zik-Desktop-Compagnon">ZikIA Desktop Compagnon</a>
+    A desktop companion is available: <a href="https://github.com/ZikIA-Group/ZikIA-Desktop-Companion">ZikIA Desktop Companion</a>
     controls your library and playback from a Windows or Linux PC.
   </p>
   <p>
@@ -29,22 +29,18 @@
   </p>
 </div>
 
-  <br>
-  
-</div>
+<br>
 
 <div align="center">
   <img src="assets/stats/download-card.svg" alt="ZikIA Stats" /><br>
   <img src="assets/stats/download-growth.svg" alt="Download Growth" /><br>
   <img src="assets/stats/star-growth.svg" alt="Star Growth" />
   
- <br><br>
+  <br><br>
 
-[![Launched on DevGlobe](https://devglobe.app/badges/launched-on-devglobe-dark.svg)](https://devglobe.app/projects/n-zik?utm_source=badge&utm_medium=embed)
-
-  [![License: GPL v3](https://img.shields.io/github/license/N-Zik-Group/N-Zik?style=flat&color=blue)](https://www.gnu.org/licenses/gpl-3.0)
-  [![CodeFactor](https://img.shields.io/codefactor/grade/github/N-Zik-Group/N-Zik?style=flat&label=CodeFactor)](https://www.codefactor.io/repository/github/n-zik-group/n-zik)
-
+  [![Launched on DevGlobe](https://devglobe.app/badges/launched-on-devglobe-dark.svg)](https://devglobe.app/projects/zikia?utm_source=badge&utm_medium=embed)
+  [![License: GPL v3](https://img.shields.io/github/license/ZikIA-Group/ZikIA?style=flat&color=blue)](https://www.gnu.org/licenses/gpl-3.0)
+  [![CodeFactor](https://img.shields.io/codefactor/grade/github/ZikIA-Group/ZikIA?style=flat&label=CodeFactor)](https://www.codefactor.io/repository/github/zikia-group/zikia)
 </div>
 
 > [!IMPORTANT]
@@ -52,7 +48,7 @@
 >
 > ZikIA is in maintenance mode while I clean up and reorganize the codebase and work through bug fixes. Stable releases are paused during this work.
 >
-> If you want the latest fixes and changes, try a [Dev build](https://github.com/N-Zik-Group/N-Zik/releases?q=DEV+Build&type=prerelease). Dev builds are for testing and use a separate package (`com.nevar.nzik.dev`), so you can install one alongside Stable.
+> If you want the latest fixes and changes, try a [Dev build](https://github.com/ZikIA-Group/ZikIA/releases?q=DEV+Build&type=prerelease). Dev builds are for testing and use a separate package (`com.zikia.app.dev`), so you can install one alongside Stable.
 
 > [!NOTE]
 > **YouTube Collaboration & Authorizations**
@@ -63,23 +59,23 @@
 
 # 📲 Installation
 
-[![GitHub](./assets/get-it-on/GitHub.png)](https://github.com/N-Zik-Group/N-Zik/releases/latest)
-[![BetaVersions](https://github.com/N-Zik-Group/N-Zik/blob/main/assets/get-it-on/GitHubBeta.png?raw=true)](https://github.com/N-Zik-Group/N-Zik/releases?q=&type=prerelease)
-[![F-Droid](./assets/get-it-on/F-Droid.png)](https://f-droid.org/packages/com.nevar.nzik.foss/)
-[![IzzyOnDroid](./assets/get-it-on/IzzyOnDroid.png)](https://apt.izzysoft.de/fdroid/index/apk/com.nevar.nzik.foss?repo=main)
-[![OpenAPK](./assets/get-it-on/OpenAPK.png)](https://www.openapk.net/n-zik/com.nevar.nzik.foss/)
-[![AndroidFreeware](./assets/get-it-on/AndroidFreeware.png)](https://www.androidfreeware.net/download-n-zik-apk.html)
-[![Obtainium](./assets/get-it-on/Obtainium.png)](<https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.nevar.nzik.foss%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FN-Zik-Group%2FN-Zik%22%2C%22author%22%3A%22N-Zik-Group%22%2C%22name%22%3A%22ZikIA%20(FOSS)%22%2C%22preferredApkIndex%22%3A0%2C%22additionalSettings%22%3A%7B%5C%22includePrereleases%5C%22%3Afalse%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22filterReleaseTitlesByRegEx%5C%22%3A%5C%22%5C%22%2C%5C%22filterReleaseNotesByRegEx%5C%22%3A%5C%22%5C%22%2C%5C%22verifyLatestTag%5C%22%3Afalse%2C%5C%22sortMethodChoice%5C%22%3A%22date%5C%22%2C%5C%22useLatestAssetDateAsReleaseDate%5C%22%3Afalse%2C%22releaseTitleAsVersion%5C%22%3Afalse%2C%22trackOnly%5C%22%3Afalse%2C%22versionExtractionRegEx%5C%22%3A%5C%22%5C%22%2C%5C%22matchGroupToUse%5C%22%3A%5C%22%5C%22%2C%5C%22versionDetection%5C%22%3Atrue%2C%5C%22releaseDateAsVersion%5C%22%3Afalse%2C%5C%22useVersionCodeAsOSVersion%5C%22%3Afalse%2C%22apkFilterRegEx%5C%22%3A%22ZikIA-foss%5C%5C%5C%5C.apk%5C%22%2C%5C%22invertAPKFilter%5C%22%3Afalse%2C%22autoApkFilterByArch%5C%22%3Atrue%2C%22appName%5C%22%3A%22ZikIA%20(FOSS)%22%2C%22appAuthor%5C%22%3A%22N-Zik-Group%22%2C%22shizukuPretendToBeGooglePlay%5C%22%3Afalse%2C%22allowInsecure%5C%22%3Afalse%2C%22exemptFromBackgroundUpdates%5C%22%3Afalse%2C%22skipUpdateNotifications%5C%22%3Afalse%2C%22about%5C%22%3A%22ZikIA%20is%20a%20multilingual%20YouTube%20Music%20client%20built%20with%20performance%20improvements%2C%20UI%2FUX%20refinement%2C%20and%20new%20features.%5C%22%2C%22refreshBeforeDownload%5C%22%3Afalse%2C%22includeZips%5C%22%3Afalse%2C%22zippedApkFilterRegEx%5C%22%3A%5C%22%5C%22%2C%22includeTarballs%5C%22%3Afalse%2C%22tarballedApkFilterRegEx%5C%22%3A%5C%22%5C%22%7D%2C%22overrideSource%22%3Anull%7D>)
+[![GitHub](./assets/get-it-on/GitHub.png)](https://github.com/ZikIA-Group/ZikIA/releases/latest)
+[![BetaVersions](https://github.com/ZikIA-Group/ZikIA/blob/main/assets/get-it-on/GitHubBeta.png?raw=true)](https://github.com/ZikIA-Group/ZikIA/releases?q=&type=prerelease)
+[![F-Droid](./assets/get-it-on/F-Droid.png)](https://f-droid.org/packages/com.zikia.app.foss/)
+[![IzzyOnDroid](./assets/get-it-on/IzzyOnDroid.png)](https://apt.izzysoft.de/fdroid/index/apk/com.zikia.app.foss?repo=main)
+[![OpenAPK](./assets/get-it-on/OpenAPK.png)](https://www.openapk.net/zikia/com.zikia.app.foss/)
+[![AndroidFreeware](./assets/get-it-on/AndroidFreeware.png)](https://www.androidfreeware.net/download-zikia-apk.html)
+[![Obtainium](./assets/get-it-on/Obtainium.png)](<https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.zikia.app.foss%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FZikIA-Group%2FZikIA%22%2C%22author%22%3A%22ZikIA-Group%22%2C%22name%22%3A%22ZikIA%20(FOSS)%22%2C%22preferredApkIndex%22%3A0%2C%22additionalSettings%22%3A%7B%22includePrereleases%22%3Afalse%2C%22fallbackToOlderReleases%22%3Atrue%2C%22filterReleaseTitlesByRegEx%22%3A%22%22%2C%22filterReleaseNotesByRegEx%22%3A%22%22%2C%22verifyLatestTag%22%3Afalse%2C%22sortMethodChoice%22%3A%22date%22%2C%22useLatestAssetDateAsReleaseDate%22%3Afalse%2C%22releaseTitleAsVersion%22%3Afalse%2C%22trackOnly%22%3Afalse%2C%22versionExtractionRegEx%22%3A%22%22%2C%22matchGroupToUse%22%3A%22%22%2C%22versionDetection%22%3Atrue%2C%22releaseDateAsVersion%22%3Afalse%2C%22useVersionCodeAsOSVersion%22%3Afalse%2C%22apkFilterRegEx%22%3A%22ZikIA-foss%5C.apk%22%2C%22invertAPKFilter%22%3Afalse%2C%22autoApkFilterByArch%22%3Atrue%2C%22appName%22%3A%22ZikIA%20(FOSS)%22%2C%22appAuthor%22%3A%22ZikIA-Group%22%2C%22shizukuPretendToBeGooglePlay%22%3Afalse%2C%22allowInsecure%22%3Afalse%2C%22exemptFromBackgroundUpdates%22%3Afalse%2C%22skipUpdateNotifications%22%3Afalse%2C%22about%22%3A%22ZikIA%20is%20a%20multilingual%20YouTube%20Music%20client%20built%20with%20performance%20improvements%2C%20UI%2FUX%20refinement%2C%20and%20new%20features.%22%2C%22refreshBeforeDownload%22%3Afalse%2C%22includeZips%22%3Afalse%2C%22zippedApkFilterRegEx%22%3A%22%22%2C%22includeTarballs%22%3Afalse%2C%22tarballedApkFilterRegEx%22%3A%22%22%7D%2C%22overrideSource%22%3Anull%7D>)
 [![Appteka](./assets/get-it-on/Appteka.png)](https://appteka.store/search?q=ZikIA)
 
 ## 📦 Available Builds
 
-- **Release64** & **Beta64** (`com.nevar.nzik`): Complete build with all components, 64-bit devices only (arm64-v8a + x86_64).
-- **Release32** & **Beta32** (`com.nevar.nzik`): Complete build with all components, 32-bit devices only (armeabi-v7a + x86).
-- **Minified64** (`com.nevar.nzik`): Lightweight R8-shrunk build, recommended for low-end devices, 64-bit devices only.
-- **Minified32** (`com.nevar.nzik`): Lightweight R8-shrunk build, 32-bit devices only.
-- **FOSS** (`com.nevar.nzik.foss`): One universal APK for all four supported architectures (arm64-v8a, armeabi-v7a, x86 and x86_64). In-app updates are disabled for distribution through alternative stores.
-- **Dev64** & **Dev32** (`com.nevar.nzik.dev`): Development builds from latest commits, for testing only (Dev64 64-bit only, Dev32 32-bit only).
+- **Release64** & **Beta64** (`com.zikia.app`): Complete build with all components, 64-bit devices only (arm64-v8a + x86_64).
+- **Release32** & **Beta32** (`com.zikia.app`): Complete build with all components, 32-bit devices only (armeabi-v7a + x86).
+- **Minified64** (`com.zikia.app`): Lightweight R8-shrunk build, recommended for low-end devices, 64-bit devices only.
+- **Minified32** (`com.zikia.app`): Lightweight R8-shrunk build, 32-bit devices only.
+- **FOSS** (`com.zikia.app.foss`): One universal APK for all four supported architectures (arm64-v8a, armeabi-v7a, x86 and x86_64). In-app updates are disabled for distribution through alternative stores.
+- **Dev64** & **Dev32** (`com.zikia.app.dev`): Development builds from latest commits, for testing only (Dev64 64-bit only, Dev32 32-bit only).
 
 > ℹ️ The `64` and `32` suffixes identify the supported processor architectures. FFmpeg is a separate download under Settings → Extensions. It is unavailable on 32-bit x86 devices.
 
@@ -105,7 +101,7 @@ As the developer of **ZikIA**, a free and open-source project, I oppose this req
 
 ## 📚 Wiki
 
-[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-8d5cff?style=flat)](https://deepwiki.com/N-Zik-Group/N-Zik)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-8d5cff?style=flat)](https://deepwiki.com/ZikIA-Group/ZikIA)
 
 <br>
 
@@ -140,7 +136,7 @@ Join the ZikIA Discord:
 > 🎤 The audio visualizer requires **microphone permission** and must be enabled in the settings.
 - 🕹️ **Discord Rich Presence**: Display your currently playing track directly on your Discord profile. An advanced mode adds custom text templates, activity type, up to 2 custom buttons, pause-presence, and a live interactive preview card.
 - 📰 **Discovery**: Explore moods, genres, releases, and albums from your favorite artists, plus trending picks.
-- 🔄 **Playlist Import & Export**: Easily back up, share, and restore playlists, you can import from Riplay, Spotify ([Exportify](https://exportify.net/)), Youtube Music and ZikIA
+- 🔄 **Playlist Import & Export**: Easily back up, share, and restore playlists, you can import from Riplay, Spotify ([Exportify](https://exportify.net/)), YouTube Music and ZikIA.
 - ✍️ **Advanced Lyrics Support**: Fetch, display word by word, sync and unsync lyrics with smart fallback mechanisms, edit, and translate them in real-time via Google Translate with source language detection.
 - 🎭 **Custom Themes**: Personalize the app with multiple theme options.
 - ⏲️ **Sleep Timer**: Automatically stop playback after a configurable duration.
@@ -174,7 +170,7 @@ Join the ZikIA Discord:
 - 🚫 **Dislike System**: Dislike songs, artists, and albums to keep them out of your recommendations, with dedicated "Disliked" tabs.
 - ⏯️ **Unified Player**: The full player and the mini-player are one experience; long-press the mini-player to open the in-app queue overlay.
 - 🗓️ **Rewind**: Yearly and monthly listening recaps ("My Rewind"), auto-generated Rewind playlists, background music, and deck image export.
-- 🎨 **[Theme Store (BETA)](https://github.com/N-Zik-Group/N-Zik-Theme-Store)**: Browse community themes, preview them in Normal or Glass, and apply the parts you want. Create your own themes, share them as ZIP files, or submit them to the catalog.
+- 🎨 **[Theme Store (BETA)](https://github.com/ZikIA-Group/ZikIA-Theme-Store)**: Browse community themes, preview them in Normal or Glass, and apply the parts you want. Create your own themes, share them as ZIP files, or submit them to the catalog.
 - 🚑 **Rescue Center**: Use the dedicated launcher shortcut to recover your database, settings, and themes by profile.
 - 🛠️ **Maintenance Screen**: Inspect the app state and its live subsystems, and export logs or crash reports.
 - 🚪 **First-Launch Onboarding**: A guided 4-step flow (display name, playlist import, account setup).
@@ -195,7 +191,7 @@ Glass is optional and **disabled on fresh installations**. Enable it in Settings
 
 [View the Glass demo and screenshots](#glass-gallery)
 
-Glass builds on [Square / Convx Project](https://github.com/Lelonio/Square) (GPL-3.0) and [Kyant0 AndroidLiquidGlass / Backdrop](https://github.com/Kyant0/AndroidLiquidGlass) (Apache-2.0). Full attribution and license notices appear under [ZikIA credits](ComposeN-Zik/src/androidMain/res/raw/credits.md).
+Glass builds on [Square / Convx Project](https://github.com/Lelonio/Square) (GPL-3.0) and [Kyant0 AndroidLiquidGlass / Backdrop](https://github.com/Kyant0/AndroidLiquidGlass) (Apache-2.0). Full attribution and license notices appear under [ZikIA credits](ComposeZikIA/src/androidMain/res/raw/credits.md).
 
 # 📷 Screenshots & Videos
 
@@ -431,11 +427,11 @@ Glass builds on [Square / Convx Project](https://github.com/Lelonio/Square) (GPL
 
 ## Overall
 
-[![Overall](https://crowdin-stats.rewake.org/embed/29f72ed2-fc01-4570-8c8f-3e6e9acbaf0c/overall.svg?unit=strings&theme=dark&bg=transparent&text=f4efff&muted=b8a9ca&accent=8d5cff&border=transparent)](https://crowdin.com/project/N-Zik)
+[![Overall](https://crowdin-stats.rewake.org/embed/29f72ed2-fc01-4570-8c8f-3e6e9acbaf0c/overall.svg?unit=strings&theme=dark&bg=transparent&text=f4efff&muted=b8a9ca&accent=8d5cff&border=transparent)](https://crowdin.com/project/ZikIA)
 
 ## Translation Progress
 
-[![Translation Progress](https://crowdin-stats.rewake.org/embed/29f72ed2-fc01-4570-8c8f-3e6e9acbaf0c/table.svg?theme=dark&bg=transparent&text=f4efff&muted=b8a9ca&accent=8d5cff&border=transparent)](https://crowdin.com/project/N-Zik)
+[![Translation Progress](https://crowdin-stats.rewake.org/embed/29f72ed2-fc01-4570-8c8f-3e6e9acbaf0c/table.svg?theme=dark&bg=transparent&text=f4efff&muted=b8a9ca&accent=8d5cff&border=transparent)](https://crowdin.com/project/ZikIA)
 
 ## Contributors
 
@@ -468,12 +464,11 @@ Want to:
 
 Join us on Crowdin!
 
-Android UI sources are in [the thematic catalogs](ComposeN-Zik/src/androidMain/localization/source/). Store listing sources are in [Fastlane](fastlane/source/). Submit translations through Crowdin.
+Android UI sources are in [the thematic catalogs](ComposeZikIA/src/androidMain/localization/source/). Store listing sources are in [Fastlane](fastlane/source/). Submit translations through Crowdin.
 
 > ❓ Don't see your language?
 
-[![Translated with Crowdin](https://badges.crowdin.net/badge/light/crowdin-on-dark.png)](https://crowdin.com/project/N-Zik)
-
+[![Translated with Crowdin](https://badges.crowdin.net/badge/light/crowdin-on-dark.png)](https://crowdin.com/project/ZikIA)
 
 ---
 
@@ -483,44 +478,45 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, verification and pull requests
 
 # 👀 Status
 
-[![Refresh contributor grids](https://github.com/N-Zik-Group/N-Zik/actions/workflows/readme-contributors.yml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/readme-contributors.yml)
+[![Refresh contributor grids](https://github.com/ZikIA-Group/ZikIA/actions/workflows/readme-contributors.yml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/readme-contributors.yml)
 
 ## 🛠️ Build & Deployment
 
-[![Build Stable Flavors](https://github.com/N-Zik-Group/N-Zik/actions/workflows/build-all-flavors-weekly.yml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/build-all-flavors-weekly.yml)  
-[![Build Beta](https://github.com/N-Zik-Group/N-Zik/actions/workflows/build-beta-flavor.yaml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/build-beta-flavor.yaml)  
-[![Build Dev](https://github.com/N-Zik-Group/N-Zik/actions/workflows/build-dev.yml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/build-dev.yml)  
-[![Automatic Cache Builder](https://github.com/N-Zik-Group/N-Zik/actions/workflows/cache-builder.yaml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/cache-builder.yaml)  
-[![Build & Sign Release64 Flavor Only (TEST)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/build-test.yaml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/build-test.yaml)
+[![Build Stable Flavors](https://github.com/ZikIA-Group/ZikIA/actions/workflows/build-all-flavors-weekly.yml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/build-all-flavors-weekly.yml)  
+[![Build Beta](https://github.com/ZikIA-Group/ZikIA/actions/workflows/build-beta-flavor.yaml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/build-beta-flavor.yaml)  
+[![Build Dev](https://github.com/ZikIA-Group/ZikIA/actions/workflows/build-dev.yml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/build-dev.yml)  
+[![Automatic Cache Builder](https://github.com/ZikIA-Group/ZikIA/actions/workflows/cache-builder.yaml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/cache-builder.yaml)  
+[![Build & Sign Release64 Flavor Only (TEST)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/build-test.yaml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/build-test.yaml)
 
 ## 🔄 Automation & Maintenance
 
-[![Fetch, create, and update repo's contributors](https://github.com/N-Zik-Group/N-Zik/actions/workflows/weekly-update-contributors.yaml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/weekly-update-contributors.yaml)  
-[![Automatic Dependency Submission](https://github.com/N-Zik-Group/N-Zik/actions/workflows/dependency-graph/auto-submission/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/dependency-graph/auto-submission)  
-[![Dependabot Updates](https://github.com/N-Zik-Group/N-Zik/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/dependabot/dependabot-updates)  
-[![Chores](https://github.com/N-Zik-Group/N-Zik/actions/workflows/house-keeper.yaml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/house-keeper.yaml)  
-[![Close stale tickets weekly](https://github.com/N-Zik-Group/N-Zik/actions/workflows/close-stale-tickets.yaml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/close-stale-tickets.yaml)  
-[![Comment or close on label](https://github.com/N-Zik-Group/N-Zik/actions/workflows/comment-on-label.yaml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/comment-on-label.yaml)  
-[![Update Project Stats and Chart](https://github.com/N-Zik-Group/N-Zik/actions/workflows/metrics.yml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/metrics.yml)  
-[![Update Android Lockdown Countdown](https://github.com/N-Zik-Group/N-Zik/actions/workflows/update-android-lockdown-countdown.yml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/update-android-lockdown-countdown.yml)  
-[![Sync Listen Together proto from metroproto](https://github.com/N-Zik-Group/N-Zik/actions/workflows/sync-metroproto.yml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/sync-metroproto.yml)  
-[![Add labels](https://github.com/N-Zik-Group/N-Zik/actions/workflows/add-labels.yaml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/add-labels.yaml)  
-[![ZikIA Roadmap](https://github.com/N-Zik-Group/N-Zik/actions/workflows/mobile-roadmap.yml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/mobile-roadmap.yml) [ZikIA roadmap](https://github.com/orgs/N-Zik-Group/projects/1) <br />
+[![Fetch, create, and update repo's contributors](https://github.com/ZikIA-Group/ZikIA/actions/workflows/weekly-update-contributors.yaml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/weekly-update-contributors.yaml)  
+[![Automatic Dependency Submission](https://github.com/ZikIA-Group/ZikIA/actions/workflows/dependency-graph/auto-submission/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/dependency-graph/auto-submission)  
+[![Dependabot Updates](https://github.com/ZikIA-Group/ZikIA/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/dependabot/dependabot-updates)  
+[![Chores](https://github.com/ZikIA-Group/ZikIA/actions/workflows/house-keeper.yaml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/house-keeper.yaml)  
+[![Close stale tickets weekly](https://github.com/ZikIA-Group/ZikIA/actions/workflows/close-stale-tickets.yaml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/close-stale-tickets.yaml)  
+[![Comment or close on label](https://github.com/ZikIA-Group/ZikIA/actions/workflows/comment-on-label.yaml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/comment-on-label.yaml)  
+[![Update Project Stats and Chart](https://github.com/ZikIA-Group/ZikIA/actions/workflows/metrics.yml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/metrics.yml)  
+[![Update Android Lockdown Countdown](https://github.com/ZikIA-Group/ZikIA/actions/workflows/update-android-lockdown-countdown.yml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/update-android-lockdown-countdown.yml)  
+[![Sync Listen Together proto from metroproto](https://github.com/ZikIA-Group/ZikIA/actions/workflows/sync-metroproto.yml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/sync-metroproto.yml)  
+[![Add labels](https://github.com/ZikIA-Group/ZikIA/actions/workflows/add-labels.yaml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/add-labels.yaml)  
+[![ZikIA Roadmap](https://github.com/ZikIA-Group/ZikIA/actions/workflows/mobile-roadmap.yml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/mobile-roadmap.yml) [ZikIA roadmap](https://github.com/orgs/ZikIA-Group/projects/1) <br />
 
-[![Roadmap Reconciliation](https://github.com/N-Zik-Group/N-Zik/actions/workflows/roadmap-reconcile.yml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/roadmap-reconcile.yml)
-[![Manual issue assignment scans](https://github.com/N-Zik-Group/N-Zik/actions/workflows/auto-assign-issues.yml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/auto-assign-issues.yml)  
-[![CodeQL](https://github.com/N-Zik-Group/N-Zik/actions/workflows/codeql.yml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/codeql.yml)  
-[![Label automation tests](https://github.com/N-Zik-Group/N-Zik/actions/workflows/label-automation-tests.yml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/label-automation-tests.yml)  
-[![Fetch, create, and update repo's translators](https://github.com/N-Zik-Group/N-Zik/actions/workflows/weekly-update-translators.yaml/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/weekly-update-translators.yaml)  
-[![Copilot](https://github.com/N-Zik-Group/N-Zik/actions/workflows/agents/copilot-pull-request-reviewer/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/agents/copilot-pull-request-reviewer)  
-[![CodeQL - Code Quality](https://github.com/N-Zik-Group/N-Zik/actions/workflows/github-code-quality/codeql/badge.svg)](https://github.com/N-Zik-Group/N-Zik/actions/workflows/github-code-quality/codeql)  
+[![Roadmap Reconciliation](https://github.com/ZikIA-Group/ZikIA/actions/workflows/roadmap-reconcile.yml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/roadmap-reconcile.yml)
+[![Manual issue assignment scans](https://github.com/ZikIA-Group/ZikIA/actions/workflows/auto-assign-issues.yml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/auto-assign-issues.yml)  
+[![CodeQL](https://github.com/ZikIA-Group/ZikIA/actions/workflows/codeql.yml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/codeql.yml)  
+[![Label automation tests](https://github.com/ZikIA-Group/ZikIA/actions/workflows/label-automation-tests.yml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/label-automation-tests.yml)  
+[![Fetch, create, and update repo's translators](https://github.com/ZikIA-Group/ZikIA/actions/workflows/weekly-update-translators.yaml/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/weekly-update-translators.yaml)  
+[![Copilot](https://github.com/ZikIA-Group/ZikIA/actions/workflows/agents/copilot-pull-request-reviewer/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/agents/copilot-pull-request-reviewer)  
+[![CodeQL - Code Quality](https://github.com/ZikIA-Group/ZikIA/actions/workflows/github-code-quality/codeql/badge.svg)](https://github.com/ZikIA-Group/ZikIA/actions/workflows/github-code-quality/codeql)  
 
 # 👥 Contributors
+
 <!-- principal -->
 <p align="center">
-<a href="https://github.com/pixelab-ia"><img src="./assets/design/zikia_logo.png
-" width="54" height="54" alt="PixeLab-IA" title="PixeLab-IA" /></a>
+<a href="https://github.com/pixelab-ia"><img src="./assets/design/zikia_logo.png" width="54" height="54" alt="PixeLab-IA" title="PixeLab-IA" /></a>
 </p>
+
 <!-- project-contributors:start -->
 <p align="center">
 <a href="https://github.com/NEVARLeVrai"><img src="https://avatars.githubusercontent.com/u/63956787?v=4" width="54" height="54" alt="NEVARLeVrai" title="NEVARLeVrai" /></a>
@@ -577,7 +573,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, verification and pull requests
 <a href="https://github.com/AlejandroMoc"><img src="https://avatars.githubusercontent.com/u/118225979?v=4" width="54" height="54" alt="AlejandroMoc" title="AlejandroMoc" /></a>
 </p>
 <!-- project-contributors:end -->
-
 
 > [!NOTE]
 > ## Collaboration & Trademark Notice
